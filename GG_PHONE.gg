@@ -1,0 +1,25 @@
+# GG PHONE project manifest
+# Creator: 777GDONLINE
+# Version: 2.0
+# This file is a project manifest placeholder, not an executable GGcode program.
+
+project: GG PHONE
+creator: 777GDONLINE
+version: 2.0
+status: planning
+architecture: modular
+
+modules:
+  - apps
+  - system
+  - account
+  - cloud
+  - store
+  - devices
+  - accessories
+  - services
+  - design
+  - docs
+  - security
+  - backend
+  - tests
